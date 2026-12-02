@@ -85,6 +85,7 @@ if ($initialProjectId <= 0 && $requestedProjectId > 0) {
 <!doctype html>
 <html lang="es">
 <head>
+  <link rel="icon" type="image/svg+xml" href="/assets/esforzados-brand.svg">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trazabilidad · Proyecto → Sesión → Q&amp;A</title>
