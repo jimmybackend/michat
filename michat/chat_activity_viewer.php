@@ -188,6 +188,7 @@ $txtUrl = '?trace_id=' . rawurlencode($traceId) . '&session_id=' . $sessionId . 
 ?><!doctype html>
 <html lang="es">
 <head>
+  <link rel="icon" type="image/svg+xml" href="/assets/esforzados-brand.svg">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proceso de respuesta <?= $assistant ? '#' . (int)$assistant['id_'] : h(substr($traceId,0,8)) ?></title>
