@@ -7,6 +7,7 @@ declare(strict_types=1);
 <!doctype html>
 <html lang="es-MX">
 <head>
+  <link rel="icon" type="image/svg+xml" href="/assets/esforzados-brand.svg">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#081724">
@@ -16,8 +17,7 @@ declare(strict_types=1);
   <meta property="og:description" content="Conversaciones, proyectos y documentos con inteligencia artificial en un entorno privado.">
   <meta property="og:image" content="https://esforzados.com/assets/carousel-chat.png">
   <link rel="canonical" href="https://chat.esforzados.com/">
-  <link rel="icon" href="ellogo.png" type="image/png">
-  <title>Esforzados Chat | Acceso privado</title>
+<title>Esforzados Chat | Acceso privado</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
   <style>
     :root { color-scheme: dark; --bg: #081724; --panel: #102738; --ink: #edf7fc; --muted: #b5c8d4; --accent: #65e4c2; }
