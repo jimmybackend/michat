@@ -6,7 +6,8 @@ if (empty($_SESSION['usuario']) || (int)($_SESSION['user_id'] ?? 0) < 1) { heade
 if (empty($_SESSION['csrf_token'])) $_SESSION['csrf_token']=bin2hex(random_bytes(32));
 $csrf=(string)$_SESSION['csrf_token'];
 ?><!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="es"><head>
+  <link rel="icon" type="image/svg+xml" href="/assets/esforzados-brand.svg"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="csrf-token" content="<?=htmlspecialchars($csrf,ENT_QUOTES,'UTF-8')?>">
 <title>Task Center · MiChat</title><link rel="stylesheet" href="css/task-center.css"></head>
 <body><header class="top"><a href="chat.php" class="brand">MiChat</a><div><a href="chat.php">Chat</a><a href="trace_explorer.php">Trace Explorer</a><div class="task-center-tabs" role="tablist" aria-label="Superficie operativa"><button id="tasks-tab" type="button" role="tab" aria-selected="true" aria-controls="workspace">Tasks</button><button id="recurrence-tab" type="button" role="tab" aria-selected="false" aria-controls="recurrence-workspace">Reglas recurrentes</button></div><button id="refresh" type="button">Actualizar</button></div></header>
