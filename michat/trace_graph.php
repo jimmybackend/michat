@@ -45,6 +45,7 @@ if ($traceId !== '' && !preg_match('/^[A-Za-z0-9_-]{16,36}$/', $traceId)) {
 <!doctype html>
 <html lang="es">
 <head>
+  <link rel="icon" type="image/svg+xml" href="/assets/esforzados-brand.svg">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grafo de ejecución · Respuesta<?= $answerId > 0 ? ' #' . $answerId : '' ?></title>
